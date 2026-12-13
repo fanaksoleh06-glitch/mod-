@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "icraft",
+  "version": "${version}",
+  "name": "iCraft",
+  "description": "Pemutar musik ringan di dalam game, lengkap dengan lirik.",
+  "environment": "client",
+  "entrypoints": { "client": ["id.icraft.ICraftClient"] },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
